@@ -2,12 +2,18 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
+import Nav from './client/components/Nav.tsx';
+import Map from './client/components/Map.tsx';
+import Main from './client/components/Main.tsx'
+import CountdownTimer from './CountDownTimer';
 import reportWebVitals from './reportWebVitals';
+// Import all of Bootstrap's JS
+import * as bootstrap from 'bootstrap';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Main />
   </React.StrictMode>
 );
 
